@@ -1,0 +1,1 @@
+import{t as e}from"./gift-counter-B9Z2882I.js";var t={assets:[{id:`ribbon-card`,kind:`image`,url:`/assets/card-CJG7YgxB.jpg`}],async mount(t){let n=new Image;n.src=t.assets.image(`ribbon-card`),await n.decode(),t.setMode(`object`);let r=t.audio.score(t.signal);t.timeline.subscribe(()=>r(`silk`,.21),t.signal),e(t,()=>t.go(`s02`),n)}};export{t as scene};
