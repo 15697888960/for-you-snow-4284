@@ -1,1 +1,0 @@
-var e=typeof matchMedia==`function`&&matchMedia(`(pointer: coarse)`).matches,t=t=>Math.min(t,e?1.25:t);export{t as n,e as t};
