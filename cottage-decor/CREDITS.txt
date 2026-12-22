@@ -1,0 +1,4 @@
+﻿Poly Haven decor assets for 为你落雪 cottage — CC0 1.0 Universal
+https://polyhaven.com/a/potted_plant_04 — Potted Plant 04
+https://polyhaven.com/a/wicker_basket_01 — Wicker Basket 01
+Downloaded glTF 1k variants, used locally without external network at runtime.
