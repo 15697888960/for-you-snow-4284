@@ -1,0 +1,1 @@
+var e=new URL(`winter-shop-CYARMTHo.glb`,import.meta.url).href;export{e as t};

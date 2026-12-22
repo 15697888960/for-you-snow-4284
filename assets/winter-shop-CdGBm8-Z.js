@@ -1,1 +1,0 @@
-var e=`/assets/winter-shop-CYARMTHo.glb`;export{e as t};
